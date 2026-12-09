@@ -143,22 +143,41 @@ The project can be extended with the following features:
 
 
 ### Main Menu
-<!-- Add main menu screenshot here -->
+
+<img width="482" height="271" alt="Screenshot 2026-12-09 140408" src="https://github.com/user-attachments/assets/e486af1b-2086-45ec-b7d6-21cacf95f0f3" />
+
 
 ### Farm Environment
-<!-- Add farm screenshot here -->
+
+<img width="428" height="239" alt="Screenshot 2026-12-09 140426" src="https://github.com/user-attachments/assets/3c0528b8-34c9-4459-a79b-0b70ed0b9879" />
+
 
 ### Home Environment
-<!-- Add home screenshot here -->
+<img width="527" height="269" alt="image" src="https://github.com/user-attachments/assets/79180140-281a-401d-be10-d8e4a5637646" />
+<img width="554" height="313" alt="Screenshot 2026-12-09 143331" src="https://github.com/user-attachments/assets/ca0dc14c-9700-4574-9741-1e0e81967996" />
+
 
 ### Town Environment
-<!-- Add town screenshot here -->
+<img width="515" height="290" alt="Screenshot 2026-12-09 140724" src="https://github.com/user-attachments/assets/5da7a302-cec0-456b-b731-ec20a9ca3eab" />
+
+
 
 ### Crop Growth Stages
-<!-- Add tomato and cabbage growth screenshots here -->
+<img width="392" height="219" alt="Screenshot 2026-12-09 140619" src="https://github.com/user-attachments/assets/6cf777c0-4991-43a6-ad33-7f0765da71f1" />
+<img width="384" height="217" alt="Screenshot 2026-12-09 140628" src="https://github.com/user-attachments/assets/f759057d-0ef5-48de-92b8-3b1061cf8748" />
+<img width="410" height="232" alt="Screenshot 2026-12-09 140641" src="https://github.com/user-attachments/assets/847de918-8ae0-4e95-a858-3735a2011388" />
+<img width="407" height="227" alt="Screenshot 2026-12-09 140652" src="https://github.com/user-attachments/assets/0c74baec-df00-4162-8768-50a83ebf7849" />
 
 ### Gameplay and Inventory
-<!-- Add gameplay screenshot here -->
+<img width="503" height="282" alt="Screenshot 2026-12-09 140559" src="https://github.com/user-attachments/assets/09b09187-6a10-4db1-baac-c61de25f4423" />
+<img width="473" height="266" alt="Screenshot 2026-12-09 140744" src="https://github.com/user-attachments/assets/7dcd80fe-c7e9-4dc6-af63-7581aca6083c" />
+
+<img width="470" height="262" alt="Screenshot 2026-12-09 140758" src="https://github.com/user-attachments/assets/3bc780b8-3fbf-44fb-b791-387b08327061" />
+### Day and Night Cycles
+<img width="479" height="271" alt="Screenshot 2026-12-09 140448" src="https://github.com/user-attachments/assets/e210cb0b-06bc-4fd6-9d6a-91ed61152643" />
+<img width="503" height="283" alt="Screenshot 2026-12-09 140533" src="https://github.com/user-attachments/assets/f61e7384-1ab0-41be-ae73-3b23456fc0fb" />
+
+
 
 ---
 
